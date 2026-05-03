@@ -1,0 +1,30 @@
+# 后端
+campus-practice-system/target/
+campus-practice-system/.mvn/wrapper/maven-wrapper.jar
+campus-practice-system/.idea/
+campus-practice-system/.vscode/
+campus-practice-system/*.iml
+campus-practice-system/.spring-boot-devtools.properties
+
+# 前端
+campus-web/node_modules/
+campus-web/dist/
+campus-web/.idea/
+campus-web/.vscode/
+campus-web/*.log
+campus-web/.DS_Store
+
+# 通用
+*.class
+*.log
+*.jar
+*.war
+*.ear
+target/
+node_modules/
+.DS_Store
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
